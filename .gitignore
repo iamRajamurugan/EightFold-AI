@@ -1,0 +1,16 @@
+# Local IDE / agent settings
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db
